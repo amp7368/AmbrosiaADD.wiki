@@ -34,3 +34,20 @@ Create a profile for a player
 This will link a player's Minecraft account by [profile_name] if a matching account was found.
 Optionally, link a player's discord in the same command
 
+## /link
+* ### /link discord [profile_name] [discord]
+Link a profile with the player's Discord
+* ### /link minecraft [profile_name] [minecraft]
+Link a profile with the player's Minecraft
+
+## /profile_view
+
+
+# Casino Manager
+// todo
+## /delete
+* ### /delete profile [profile_name]
+Delete a player's profile *only works if there are no entries (deposits/winnings) associated with the account*
+* ### /delete entry [id]
+Delete an entry by its id. Should only be used if a mistake was made.
+
