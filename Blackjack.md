@@ -10,5 +10,6 @@ When a game is started, you can hit (draw a card) or stand (stop drawing cards).
 
 ## Rules
 
-Dealer must stand on all 17s
-Blackjack pays 3 to 2
+-   Dealer must stand on all 17s
+-   Blackjack pays 3 to 2
+-   Each game is played with 2 randomly shuffled decks
