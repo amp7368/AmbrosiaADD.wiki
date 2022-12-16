@@ -38,10 +38,30 @@ In the `./gradle.properties` file, set the `botsBuildDir=` to the (possibly abso
 
 Run the `gradle shadowJar` task. It will build in the `./build` directory, and copy to `${botsBuildDir}/ambrosia` if you have it set.
 
-# Next steps
+# Database
 
 Head over to one of the following depending on how you plan to run the bot
 
 ## [Without Docker](https://github.com/amp7368/AmbrosiaADD/wiki/EnvironmentNoDocker)
 
 ## [With Docker](https://github.com/amp7368/AmbrosiaADD/wiki/EnvironmentDocker)
+
+After you've completed the steps in one of these guides, continue to the next section here for configuration.
+
+# Configuration
+
+## Database Connection
+
+Fill in the appropriate fields for the database connection in the generated `./Database/Config/Database.config.json`.  
+Then change `isConfigured` to `true`, and `DROP_THE_DATABASE_AND_RECREATE` to `true`  
+Then run the bot again to generate more files. Again it should fail, but with a different warning
+
+## Discord Bot
+
+Fill in the appropriate fields for the discord bot in the generated `./Discord/Config/Discord.config.json`. Refer to [Developer Portal](https://discord.com/developers/applications) for your Bot token.
+
+Fill in the appropritate fields in `./Discord/Config/Permissions.config.json` as well.
+
+# Finishing up
+
+You should be able to run the bot now! Remember to change `DROP_THE_DATABASE_AND_RECREATE` back to `false`

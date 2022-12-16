@@ -29,20 +29,8 @@ java -jar "./AmbrosiaADD-1.0-SNAPSHOT-all.jar" -o true
 @pause
 ```
 
-This should ask you to configure the generated database config
+This should start, then ask you to configure the generated database config
 
-## Database Connection
-
-Fill in the appropriate fields for the database connection in the generated `./Database/Config/Database.config.json`.  
-Then change `isConfigured` to `true`, and `DROP_THE_DATABASE_AND_RECREATE` to `true`  
-Then run the bot again. Again it should fail, but with a different warning
-
-## Discord Bot
-
-Fill in the appropriate fields for the discord bot in the generated `./Discord/Config/Discord.config.json`. Refer to [Developer Portal](https://discord.com/developers/applications) for your Bot token.
-
-Fill in the appropritate fields in `./Discord/Config/Permissions.config.json` as well.
-
-# Finishing up
-
-You should be able to run the bot now! Remember to change `DROP_THE_DATABASE_AND_RECREATE` back to `false`
+Head to
+[Configuration](https://github.com/amp7368/AmbrosiaADD/wiki/Environment#configuration)
+for steps on how to configure the Bot
