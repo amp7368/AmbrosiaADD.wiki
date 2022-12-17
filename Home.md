@@ -15,7 +15,6 @@
 ## All general player commands are found in the [Commands](https://github.com/amp7368/AmbrosiaADD/wiki/Commands) Wiki Section
 
 -   ## /help
-    -   `/help blackjack`
 -   ## [/blackjack [emeralds]](https://github.com/amp7368/AmbrosiaADD/wiki/Blackjack)
     Play a game of blackjack with the specified bet amount
 
