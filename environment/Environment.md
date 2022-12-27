@@ -28,7 +28,7 @@ Ask to be invited so you can push commits to the repository
 
 ## Gradle sync
 
-From here, you can refresh gradle to sync the dependencies.
+From here, you can refresh gradle to sync the dependencies. There is a gradle menu on the top-right of IntelliJ. The refresh icon will sync gradle with the build.gradle file to sync the dependencies.
 
 ## gradle.properties
 
@@ -36,7 +36,7 @@ In the `./gradle.properties` file, set the `botsBuildDir=` to the (possibly abso
 
 ## shadowJar
 
-Run the `gradle shadowJar` task. It will build in the `./build` directory, and copy to `${botsBuildDir}/ambrosia` if you have it set.
+Run the `gradle shadowJar` task. It will build in the `./build` directory, and copy to `${botsBuildDir}/ambrosia` if you have it set. To run the shadowJar task. Using the menu specified in the `Gradle Sync` section of this tutorial, You can navigate the tree `%ProjectName% > Tasks > shadow > shadowJar`.
 
 # Database
 
